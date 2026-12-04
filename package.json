@@ -1,0 +1,24 @@
+{
+  "name": "@elnemer/devtool-ts-ndjson-stream-stats",
+  "version": "1.0.0",
+  "description": "NDJSON Structured Log Aggregator & p99 Profiler",
+  "type": "module",
+  "main": "index.mjs",
+  "bin": {
+    "devtool-ts-ndjson-stream-stats": "./index.mjs"
+  },
+  "scripts": {
+    "test": "node --test index.test.mjs",
+    "start": "node index.mjs"
+  },
+  "keywords": [
+    "developer-tools",
+    "cli",
+    "nodejs",
+    "typescript",
+    "devtools",
+    "devtool-ts-ndjson-stream-stats"
+  ],
+  "author": "Eng. Mahmoud Bek ElNemer <tt21913@gmail.com>",
+  "license": "MIT"
+}
